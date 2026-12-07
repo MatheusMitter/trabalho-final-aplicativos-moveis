@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Primeira linha do Top 10: o pódio com as três maiores pontuações (2º, 1º e 3º lugares). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    android:baselineAligned="false"
+    android:gravity="bottom"
+    android:orientation="horizontal"
+    android:paddingTop="6dp">
+
+    <include
+        android:id="@+id/colunaSegundo"
+        layout="@layout/coluna_podio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+    <include
+        android:id="@+id/colunaPrimeiro"
+        layout="@layout/coluna_podio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.12" />
+
+    <include
+        android:id="@+id/colunaTerceiro"
+        layout="@layout/coluna_podio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+</LinearLayout>

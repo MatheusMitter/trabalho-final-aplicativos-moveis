@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Regras de backup automático (dispositivos anteriores ao Android 12).
+   O recorde e o apelido ficam em SharedPreferences e entram no backup padrão.
+   Veja https://developer.android.com/guide/topics/data/autobackup
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+</full-backup-content>

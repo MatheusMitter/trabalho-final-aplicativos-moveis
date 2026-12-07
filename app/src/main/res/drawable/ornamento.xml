@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filete com losango no centro, usado embaixo dos títulos. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="132dp"
+    android:height="12dp"
+    android:viewportWidth="132"
+    android:viewportHeight="12">
+    <path
+        android:fillColor="#FFE8C06A"
+        android:pathData="M0,5.5h54v1H0zM78,5.5h54v1H78zM66,1l5,5 -5,5 -5,-5z" />
+</vector>

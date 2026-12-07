@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Véu sobre a imagem da tela inicial: escurece o topo (perfil e ícones) e funde a base com o fundo. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:centerColor="#590A0D14"
+        android:centerY="0.35"
+        android:endColor="#FF0A0D14"
+        android:startColor="#B30A0D14" />
+</shape>

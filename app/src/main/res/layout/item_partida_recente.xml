@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Um cartão da faixa "Suas últimas partidas" da tela inicial. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardPartida"
+    android:layout_width="132dp"
+    android:layout_height="match_parent"
+    android:layout_marginEnd="10dp"
+    app:cardBackgroundColor="@color/superficie"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/contorno"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp">
+
+        <TextView
+            android:id="@+id/textQuando"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="5dp"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            app:drawableTint="@color/ouro"
+            android:textColor="@color/texto_suave"
+            android:textSize="12sp"
+            tools:text="hoje" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/textPontuacao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/gloock"
+                android:includeFontPadding="false"
+                android:textColor="@color/texto"
+                android:textSize="27sp"
+                tools:text="1.725" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="@string/unidade_pontos"
+                android:textColor="@color/texto_inativo"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textDuracao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:drawablePadding="5dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/texto_suave"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_relogio_pequeno"
+            app:drawableTint="@color/texto_inativo"
+            tools:text="1 min 12 s" />
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

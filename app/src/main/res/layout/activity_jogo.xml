@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingHorizontal="14dp"
+    tools:context=".JogoActivity">
+
+    <!-- Barra do topo: desistir, nome da cena e som -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="-8dp"
+        android:gravity="center_vertical"
+        android:minHeight="52dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonDesistir"
+            style="@style/Widget.Replica.BotaoDeIcone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/descricao_desistir"
+            app:icon="@drawable/ic_fechar" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textCena"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/gloock"
+                android:includeFontPadding="false"
+                android:letterSpacing="0.02"
+                android:maxLines="1"
+                android:textColor="@color/texto"
+                android:textSize="22sp"
+                tools:text="Natureza-morta com limões" />
+
+            <TextView
+                android:id="@+id/textNivel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/ouro"
+                android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+                tools:text="Nível Curador" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonSom"
+            style="@style/Widget.Replica.BotaoDeIcone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/descricao_som_ligado"
+            app:icon="@drawable/ic_som_ligado" />
+    </LinearLayout>
+
+    <!-- Placar: pontos, tempo e diferenças encontradas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <!-- Em cada coluna o aviso passageiro (+pontos, −segundos) fica ao lado do rótulo sem empurrá-lo. -->
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/textRotuloPontos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="@string/rotulo_pontos"
+                android:textAppearance="@style/TextAppearance.Replica.Rotulo" />
+
+            <TextView
+                android:id="@+id/textGanho"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBaseline="@id/textRotuloPontos"
+                android:layout_marginStart="8dp"
+                android:layout_toEndOf="@id/textRotuloPontos"
+                android:alpha="0"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/verde"
+                android:textSize="12sp"
+                tools:alpha="1"
+                tools:text="+125" />
+
+            <TextView
+                android:id="@+id/textPontos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/textRotuloPontos"
+                android:layout_alignParentStart="true"
+                android:includeFontPadding="false"
+                android:textAppearance="@style/TextAppearance.Replica.Placar"
+                tools:text="1.250" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/textRotuloTempo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:text="@string/rotulo_tempo"
+                android:textAppearance="@style/TextAppearance.Replica.Rotulo" />
+
+            <TextView
+                android:id="@+id/textPenalidade"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignBaseline="@id/textRotuloTempo"
+                android:layout_marginStart="6dp"
+                android:layout_toEndOf="@id/textRotuloTempo"
+                android:alpha="0"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/vermelhao_texto"
+                android:textSize="12sp"
+                tools:alpha="1"
+                tools:text="−5 s" />
+
+            <TextView
+                android:id="@+id/textTempo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/textRotuloTempo"
+                android:layout_centerHorizontal="true"
+                android:includeFontPadding="false"
+                android:textAppearance="@style/TextAppearance.Replica.Placar"
+                tools:text="1:12" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/textRotuloDiferencas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:text="@string/rotulo_diferencas"
+                android:textAppearance="@style/TextAppearance.Replica.Rotulo" />
+
+            <TextView
+                android:id="@+id/textEncontradas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/textRotuloDiferencas"
+                android:layout_alignParentEnd="true"
+                android:includeFontPadding="false"
+                android:textAppearance="@style/TextAppearance.Replica.Placar"
+                tools:text="3/7" />
+        </RelativeLayout>
+    </LinearLayout>
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progressTempo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:max="1000"
+        android:progress="1000"
+        app:indicatorColor="@color/ouro"
+        app:indicatorTrackGapSize="0dp"
+        app:trackColor="@color/contorno"
+        app:trackCornerRadius="2dp"
+        app:trackStopIndicatorSize="0dp"
+        app:trackThickness="4dp" />
+
+    <!-- As duas imagens dividem por igual a altura que sobra na tela -->
+    <com.aplicativosmoveis.replica.jogo.QuadroView
+        android:id="@+id/quadroOriginal"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/descricao_quadro_original" />
+
+    <com.aplicativosmoveis.replica.jogo.QuadroView
+        android:id="@+id/quadroReplica"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/descricao_quadro_replica" />
+
+    <!-- Rodapé: dica e sequência de acertos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="62dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonDica"
+            style="@style/Widget.Replica.Botao.Dica"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/ic_dica"
+            tools:text="Dica · 2" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/textSequencia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/ambar"
+            android:textSize="15sp"
+            android:visibility="invisible"
+            tools:text="Sequência ×3"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+</LinearLayout>

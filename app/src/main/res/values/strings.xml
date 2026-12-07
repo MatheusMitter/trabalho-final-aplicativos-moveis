@@ -1,0 +1,171 @@
+<resources>
+    <string name="app_name">Réplica</string>
+
+    <!-- Tela inicial -->
+    <string name="rotulo_jogo">Jogo dos 7 erros</string>
+    <string name="lema">Sete erros entregam a falsificação.</string>
+    <string name="rotulo_recorde">Seu recorde</string>
+    <string name="recorde_sem_partidas">Termine uma partida para marcar seu recorde</string>
+    <string name="recorde_detalhe">em %1$s · nível %2$s</string>
+    <string name="botao_meus_recordes">Meus recordes</string>
+    <string name="rotulo_ultimas_partidas">Suas últimas partidas</string>
+    <string name="botao_ver_todas">Ver todas</string>
+    <string name="descricao_partidas_anteriores">Mostrar as partidas mais recentes</string>
+    <string name="descricao_partidas_seguintes">Mostrar as partidas mais antigas</string>
+    <string name="partidas_sem_perfil">Crie seu perfil para acompanhar suas partidas aqui.</string>
+    <string name="partidas_vazio">Suas partidas aparecem aqui depois da primeira investigação.</string>
+    <string name="partidas_falha">Sem resposta do WebService. Suas partidas voltam a aparecer quando a conexão voltar.</string>
+    <string name="rotulo_dificuldade">Dificuldade</string>
+    <string name="dificuldade_visitante">Visitante</string>
+    <string name="dificuldade_curador">Curador</string>
+    <string name="dificuldade_perito">Perito</string>
+    <string name="dificuldade_resumo">%1$d s de relógio · pontos ×%2$s · erro custa %3$d s · %4$s</string>
+    <plurals name="dicas">
+        <item quantity="one">%d dica</item>
+        <item quantity="other">%d dicas</item>
+    </plurals>
+    <string name="botao_nova_partida">Nova partida</string>
+    <string name="botao_historico">Histórico de Jogadas</string>
+    <string name="descricao_som_ligado">Som ligado. Toque para desligar.</string>
+    <string name="descricao_som_desligado">Som desligado. Toque para ligar.</string>
+    <string name="descricao_chamadas">Ver as chamadas HTTP</string>
+
+    <!-- Perfil: apelido, avatar e posição no ranking -->
+    <string name="perfil_criar">Criar perfil</string>
+    <string name="perfil_criar_detalhe">Escolha apelido e avatar</string>
+    <string name="posicao_formatada">Posição #%1$d de %2$d</string>
+    <string name="posicao_consultando">Consultando ranking…</string>
+    <string name="posicao_sem_partidas">Ainda fora do ranking</string>
+    <string name="posicao_indisponivel">Ranking indisponível</string>
+    <string name="descricao_perfil">Seu perfil. Toque para trocar o apelido ou o avatar.</string>
+    <string name="perfil_titulo">Seu perfil</string>
+    <string name="perfil_titulo_primeira_vez">Quem investiga?</string>
+    <string name="perfil_camera">Câmera</string>
+    <string name="perfil_galeria">Galeria</string>
+    <string name="perfil_rotulo_avatares">Ou escolha um avatar</string>
+    <string name="perfil_mensagem">O apelido é público: não use seu nome real. A foto fica só neste aparelho.</string>
+    <string name="perfil_agora_nao">Agora não</string>
+    <string name="perfil_sem_camera">Este aparelho não tem câmera. Use a galeria ou um dos avatares.</string>
+    <string name="perfil_falha_camera">Não foi possível abrir a câmera deste aparelho.</string>
+    <string name="perfil_falha_foto">Não foi possível usar essa imagem.</string>
+    <string name="descricao_avatar_pronto">Avatar %1$d</string>
+    <string name="descricao_avatar_escolhido">Avatar escolhido</string>
+    <string name="apelido_dica">Apelido</string>
+    <string name="apelido_vazio">Digite um apelido para jogar.</string>
+    <string name="salvar">Salvar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="fechar">Fechar</string>
+
+    <!-- Meus recordes -->
+    <string name="recordes_titulo">Meus recordes</string>
+    <string name="recordes_local">Recorde guardado neste aparelho</string>
+    <string name="recordes_pontuacoes">Melhores pontuações</string>
+    <string name="recordes_tempos">Vitórias mais rápidas</string>
+    <string name="recordes_sem_pontuacoes">Nenhuma partida registrada com este apelido ainda.</string>
+    <string name="recordes_sem_resposta">Sem resposta do WebService: não deu para consultar suas pontuações agora.</string>
+    <string name="recordes_sem_tempos">Ache as sete diferenças antes de o relógio zerar para marcar seu primeiro tempo.</string>
+    <string name="recordes_origem">As pontuações vêm do WebService. Os tempos são das vitórias jogadas neste aparelho.</string>
+    <string name="recorde_detalhe_pontuacao">%1$s · %2$s</string>
+    <!-- Em duas linhas: numa só o texto não cabe ao lado do tempo e quebrava deixando um "·" solto. -->
+    <string name="recorde_detalhe_tempo">%1$s pts · %2$s\n%3$s</string>
+
+    <!-- Partida -->
+    <string name="rotulo_pontos">Pontos</string>
+    <string name="rotulo_tempo">Tempo</string>
+    <string name="rotulo_diferencas">Diferenças</string>
+    <string name="rotulo_original">ORIGINAL</string>
+    <string name="rotulo_replica">RÉPLICA</string>
+    <string name="contagem_diferencas">%1$d/%2$d</string>
+    <string name="nivel_formatado">Nível %1$s</string>
+    <string name="botao_dica">Dica · %1$d</string>
+    <string name="botao_dica_esgotada">Sem dicas</string>
+    <string name="sequencia">Sequência ×%1$d</string>
+    <string name="ganho">+%1$s</string>
+    <string name="penalidade">−%1$d s</string>
+    <string name="descricao_desistir">Desistir da partida</string>
+    <string name="descricao_quadro_original">Imagem original. Toque onde encontrar uma diferença.</string>
+    <string name="descricao_quadro_replica">Réplica com sete diferenças. Toque onde encontrar uma.</string>
+    <string name="erro_cenas">Não foi possível abrir as imagens do jogo.</string>
+
+    <!-- Desistência -->
+    <string name="desistir_titulo">Desistir da partida?</string>
+    <string name="desistir_mensagem">A pontuação desta partida não será registrada.</string>
+    <string name="desistir_confirmar">Desistir</string>
+    <string name="desistir_continuar">Continuar jogando</string>
+
+    <!-- Fim da partida -->
+    <string name="fim_rotulo_vitoria">Caso resolvido</string>
+    <string name="fim_rotulo_derrota">Tempo esgotado</string>
+    <string name="fim_vitoria">Falsificação desmascarada!</string>
+    <string name="fim_derrota">O falsário escapou</string>
+    <string name="fim_pontuacao_final">Pontuação final</string>
+    <string name="fim_novo_recorde">Novo recorde</string>
+    <string name="fim_recorde_atual">Seu recorde: %1$s</string>
+    <string name="fim_recorde_anterior">Recorde anterior: %1$s</string>
+    <string name="fim_primeiro_recorde">Seu primeiro recorde neste aparelho</string>
+    <string name="fim_linha_diferencas">Diferenças encontradas</string>
+    <string name="fim_valor_diferencas">%1$d de %2$d</string>
+    <string name="fim_linha_tempo">Tempo de jogo</string>
+    <string name="fim_linha_erros">Toques errados</string>
+    <string name="fim_linha_bonus_tempo">Bônus de tempo</string>
+    <string name="fim_linha_bonus_sem_erros">Bônus sem erros</string>
+    <string name="envio_andamento">Registrando a partida no WebService…</string>
+    <!-- \u00A0 é um espaço que não quebra: "nº" e o número ficam sempre na mesma linha. -->
+    <string name="envio_ok">Partida registrada no WebService (nº\u00A0%1$d).</string>
+    <string name="envio_pendente">Sem conexão com o WebService. A partida ficou guardada e será enviada depois.</string>
+    <string name="envio_recusado">O WebService recusou o registro: %1$s</string>
+    <string name="jogar_novamente">Jogar novamente</string>
+    <string name="tela_inicial">Tela inicial</string>
+
+    <!-- Histórico de Jogadas -->
+    <string name="historico_titulo">Histórico de Jogadas</string>
+    <string name="historico_subtitulo">Partidas registradas no WebService · grupo %1$s</string>
+    <string name="aba_recentes">Recentes</string>
+    <string name="aba_melhores">Top 10</string>
+    <string name="aba_minhas">Minhas</string>
+    <string name="legenda_recentes">As 10 partidas mais recentes</string>
+    <string name="legenda_melhores">As 10 maiores pontuações</string>
+    <string name="legenda_minhas">Partidas de %1$s</string>
+    <string name="legenda_minhas_sem_perfil">Suas partidas</string>
+    <string name="historico_vazio_titulo">Nenhuma partida registrada</string>
+    <string name="historico_vazio_detalhe">Jogue uma partida para inaugurar o histórico.</string>
+    <string name="historico_minhas_vazio_titulo">Nenhuma partida sua por aqui</string>
+    <string name="historico_minhas_vazio_detalhe">Termine uma partida para ela aparecer nesta lista.</string>
+    <string name="historico_sem_perfil_titulo">Você ainda não tem perfil</string>
+    <string name="historico_sem_perfil_detalhe">Crie seu perfil na tela inicial para ver suas partidas aqui.</string>
+    <string name="historico_falha_titulo">Não foi possível consultar o WebService</string>
+    <string name="historico_falha_sem_resposta">O servidor não respondeu. Confira a conexão com a internet e tente de novo.</string>
+    <string name="historico_falha_do_servidor">O servidor respondeu com erro (%1$s). Tente de novo em instantes.</string>
+    <string name="historico_falha_de_formato">A resposta do servidor veio em um formato que o app não reconhece.</string>
+    <string name="tentar_novamente">Tentar novamente</string>
+    <plurals name="partidas_pendentes">
+        <item quantity="one">%d partida aguardando envio ao WebService</item>
+        <item quantity="other">%d partidas aguardando envio ao WebService</item>
+    </plurals>
+    <!-- Vírgula, e não "·": em tela estreita o texto quebra em duas linhas e o ponto ficaria solto no fim da primeira. -->
+    <string name="jogada_quando">%1$s, %2$s</string>
+    <string name="jogada_voce">você</string>
+    <string name="unidade_pontos">pts</string>
+    <string name="podio_primeiro">Maior pontuação</string>
+    <string name="podio_segundo">2ª maior pontuação</string>
+    <string name="podio_terceiro">3ª maior pontuação</string>
+    <!-- Embaixo de cada coluna do pódio: a data em uma linha e a duração na outra. -->
+    <string name="podio_detalhe">%1$s\n%2$s</string>
+    <string name="descricao_voltar">Voltar</string>
+    <string name="descricao_atualizar">Consultar de novo</string>
+
+    <!-- Chamadas HTTP -->
+    <string name="chamadas_titulo">Chamadas HTTP</string>
+    <string name="chamadas_subtitulo">Requisições feitas nesta sessão, com o JSON enviado e o recebido.</string>
+    <string name="chamadas_vazio_titulo">Nenhuma chamada ainda</string>
+    <string name="chamadas_vazio_detalhe">Abra o Histórico de Jogadas ou termine uma partida para ver as requisições aqui.</string>
+    <string name="chamada_enviado">JSON enviado</string>
+    <string name="chamada_recebido">JSON recebido</string>
+    <string name="chamada_falha">Sem resposta do servidor</string>
+    <string name="chamada_tempo">%1$s · %2$d ms</string>
+    <string name="chamada_codigo">HTTP %1$d</string>
+    <string name="chamada_sem_codigo">FALHA</string>
+    <string name="chamada_vazia">(vazio)</string>
+    <string name="chamada_cortada">… cortado na tela. O texto completo está no Logcat, tag ReplicaHTTP.</string>
+    <string name="descricao_limpar">Limpar a lista</string>
+</resources>

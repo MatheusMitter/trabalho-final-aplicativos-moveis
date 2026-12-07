@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Conteúdo do AlertDialog de fim de partida. Os botões são os do próprio AlertDialog. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fadingEdgeLength="20dp"
+    android:requiresFadingEdge="vertical"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="26dp"
+        android:paddingBottom="6dp">
+
+        <TextView
+            android:id="@+id/textFimRotulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+            android:textColor="@color/ouro"
+            tools:text="Caso resolvido" />
+
+        <TextView
+            android:id="@+id/textFimTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/gloock"
+            android:gravity="center"
+            android:letterSpacing="0.02"
+            android:lineSpacingExtra="2dp"
+            android:textColor="@color/texto"
+            android:textSize="28sp"
+            tools:text="Falsificação desmascarada!" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="14dp"
+            android:importantForAccessibility="no"
+            app:srcCompat="@drawable/ornamento" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:gravity="center"
+            android:text="@string/fim_pontuacao_final"
+            android:textAppearance="@style/TextAppearance.Replica.Rotulo" />
+
+        <TextView
+            android:id="@+id/textFimPontuacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/gloock"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.02"
+            android:textColor="@color/ouro"
+            android:textSize="64sp"
+            tools:text="2.450" />
+
+        <TextView
+            android:id="@+id/textFimNovoRecorde"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/fundo_etiqueta"
+            android:backgroundTint="@color/ouro"
+            android:drawablePadding="6dp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            android:text="@string/fim_novo_recorde"
+            android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+            android:textColor="@color/texto_sobre_ouro"
+            android:visibility="gone"
+            app:drawableStartCompat="@drawable/ic_trofeu_pequeno"
+            app:drawableTint="@color/texto_sobre_ouro"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/textFimRecordeAtual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Replica.Corpo"
+            android:textSize="13sp"
+            tools:text="Seu recorde: 2.450" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
+            android:background="@color/contorno" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fim_linha_diferencas"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo" />
+
+            <TextView
+                android:id="@+id/textFimDiferencas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texto"
+                android:textSize="14sp"
+                tools:text="7 de 7" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fim_linha_tempo"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo" />
+
+            <TextView
+                android:id="@+id/textFimTempo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texto"
+                android:textSize="14sp"
+                tools:text="48 s" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fim_linha_erros"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo" />
+
+            <TextView
+                android:id="@+id/textFimErros"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texto"
+                android:textSize="14sp"
+                tools:text="0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutFimBonusTempo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fim_linha_bonus_tempo"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo" />
+
+            <TextView
+                android:id="@+id/textFimBonusTempo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/verde"
+                android:textSize="14sp"
+                tools:text="+420" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutFimBonusSemErros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fim_linha_bonus_sem_erros"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo" />
+
+            <TextView
+                android:id="@+id/textFimBonusSemErros"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/verde"
+                android:textSize="14sp"
+                tools:text="+300" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/contorno" />
+
+        <!-- Situação do registro da partida no WebService -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center_vertical"
+            android:minHeight="36dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progressEnvio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                app:indicatorColor="@color/texto_suave"
+                app:indicatorSize="18dp"
+                app:trackThickness="2dp" />
+
+            <ImageView
+                android:id="@+id/imageEnvio"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:importantForAccessibility="no"
+                android:visibility="gone"
+                app:srcCompat="@drawable/ic_confirmado" />
+
+            <TextView
+                android:id="@+id/textEnvio"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="@string/envio_andamento"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

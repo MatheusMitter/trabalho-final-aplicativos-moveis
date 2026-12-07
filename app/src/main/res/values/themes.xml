@@ -1,0 +1,238 @@
+<resources>
+
+    <!-- Tema único, sempre escuro: o museu à noite, com o dourado da lanterna como cor de destaque. -->
+    <style name="Base.Theme.Replica" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ouro</item>
+        <item name="colorOnPrimary">@color/texto_sobre_ouro</item>
+        <item name="colorPrimaryContainer">@color/ouro_fundo</item>
+        <item name="colorOnPrimaryContainer">@color/ouro_claro</item>
+        <item name="colorSecondary">@color/ouro</item>
+        <item name="colorOnSecondary">@color/texto_sobre_ouro</item>
+        <item name="colorSecondaryContainer">@color/superficie_alta</item>
+        <item name="colorOnSecondaryContainer">@color/texto</item>
+        <item name="colorTertiary">@color/verde</item>
+        <item name="colorOnTertiary">@color/fundo</item>
+        <item name="android:colorBackground">@color/fundo</item>
+        <item name="colorOnBackground">@color/texto</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorSurfaceVariant">@color/superficie_alta</item>
+        <item name="colorOnSurfaceVariant">@color/texto_suave</item>
+        <item name="colorSurfaceContainerLowest">@color/fundo</item>
+        <item name="colorSurfaceContainerLow">@color/superficie</item>
+        <item name="colorSurfaceContainer">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie_alta</item>
+        <item name="colorSurfaceContainerHighest">@color/superficie_alta</item>
+        <item name="colorOutline">@color/contorno_forte</item>
+        <item name="colorOutlineVariant">@color/contorno</item>
+        <item name="colorError">@color/vermelhao_texto</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Replica.Dialogo</item>
+    </style>
+
+    <style name="Theme.Replica" parent="Base.Theme.Replica" />
+
+    <!-- Aparência dos AlertDialog -->
+    <style name="ThemeOverlay.Replica.Dialogo" parent="ThemeOverlay.Material3.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/fundo_dialogo</item>
+        <!-- O alerta ocupa a largura da tela (o fundo já o afasta 20dp de cada borda). Com os 95%
+             do padrão, os botões "Tela inicial" e "Jogar novamente" não cabiam lado a lado em
+             telas de 360dp de largura. -->
+        <item name="android:windowMinWidthMinor">100%</item>
+        <item name="android:windowTitleStyle">@style/Widget.Replica.TituloDoDialogo</item>
+        <item name="buttonBarStyle">@style/Widget.Replica.BarraDeBotoesDoDialogo</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Replica.BotaoDeDialogo.Principal</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Replica.BotaoDeDialogo</item>
+    </style>
+
+    <!--
+        Faixa dos botões do alerta. O layout do AlertDialog já afasta os botões 12dp das laterais;
+        os 12dp daqui completam os 24dp do conteúdo, para o botão cheio terminar alinhado com ele.
+        O espaço de cima e de baixo fica dentro dos próprios botões (insetTop e insetBottom, nos
+        estilos logo abaixo): o AlertDialog calcula a altura mínima desta faixa pela altura dos
+        botões, e um espaçamento vertical posto aqui cortaria os botões quando o conteúdo do
+        alerta não cabe na tela.
+    -->
+    <style name="Widget.Replica.BarraDeBotoesDoDialogo" parent="Widget.AppCompat.ButtonBar.AlertDialog">
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+    </style>
+
+    <!-- parent vazio: sem ele o Android procuraria um estilo chamado "Widget.Replica" para herdar. -->
+    <style name="Widget.Replica.TituloDoDialogo" parent="">
+        <item name="android:maxLines">2</item>
+        <item name="android:textAppearance">@style/TextAppearance.Replica.TituloDoDialogo</item>
+    </style>
+
+    <!--
+        Ação secundária do alerta: só texto.
+        Os 68dp de altura são os 50dp do botão mais a folga de 12dp em cima e de 6dp embaixo
+        (insetTop e insetBottom), que o separa do texto que vem antes e da borda do alerta.
+    -->
+    <style name="Widget.Replica.BotaoDeDialogo" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:minHeight">68dp</item>
+        <item name="android:insetTop">12dp</item>
+        <item name="android:insetBottom">6dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+    </style>
+
+    <!-- Ação principal do alerta: botão cheio, dourado, com texto escuro. Mesma altura e folgas. -->
+    <style name="Widget.Replica.BotaoDeDialogo.Principal" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/ouro</item>
+        <item name="android:textColor">@color/texto_sobre_ouro</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:minHeight">68dp</item>
+        <item name="android:insetTop">12dp</item>
+        <item name="android:insetBottom">6dp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <!-- Textos -->
+    <style name="TextAppearance.Replica.TituloDoDialogo" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/gloock</item>
+        <item name="android:fontFamily">@font/gloock</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- Rótulo pequeno em maiúsculas espaçadas, como etiqueta de museu -->
+    <style name="TextAppearance.Replica.Rotulo" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.18</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Números do placar: algarismos de largura fixa para o relógio não tremer -->
+    <style name="TextAppearance.Replica.Placar" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="TextAppearance.Replica.Corpo" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+    </style>
+
+    <style name="TextAppearance.Replica.Codigo" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <!-- Botões, do mais chamativo para o mais discreto -->
+
+    <!-- Principal: um por tela. Dourado em degradê, texto escuro e grosso, brilho dourado embaixo. -->
+    <style name="Widget.Replica.Botao.Principal" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/fundo_botao_principal</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:textColor">@color/seletor_texto_botao_principal</item>
+        <item name="iconTint">@color/seletor_texto_botao_principal</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">28dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:elevation">12dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:outlineSpotShadowColor">@color/ouro</item>
+        <item name="android:outlineAmbientShadowColor">@color/ouro</item>
+    </style>
+
+    <!-- Secundário: contorno claro sobre fundo escuro. -->
+    <style name="Widget.Replica.Botao.Secundario" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="backgroundTint">@color/fundo_botao_secundario</item>
+        <item name="strokeColor">@color/contorno_forte</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="iconTint">@color/ouro</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">22dp</item>
+        <item name="iconPadding">10dp</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Ligação: só texto dourado, para atalhos como "Ver todas". -->
+    <style name="Widget.Replica.Botao.Ligacao" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">6dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:textColor">@color/ouro</item>
+        <item name="iconTint">@color/ouro</item>
+        <item name="iconGravity">end</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">2dp</item>
+    </style>
+
+    <!-- Opção de um grupo de escolha única (dificuldade, abas do histórico) -->
+    <style name="Widget.Replica.Botao.Opcao" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textColor">@color/seletor_texto_opcao</item>
+        <item name="backgroundTint">@color/seletor_fundo_opcao</item>
+        <item name="strokeColor">@color/seletor_contorno_opcao</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="iconTint">@color/seletor_texto_opcao</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingLeft">4dp</item>
+        <item name="android:paddingRight">4dp</item>
+    </style>
+
+    <style name="Widget.Replica.Botao.Dica" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textColor">@color/seletor_texto_dica</item>
+        <item name="iconTint">@color/seletor_texto_dica</item>
+        <item name="backgroundTint">@color/ouro_fundo</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="Widget.Replica.BotaoDeIcone" parent="Widget.Material3.Button.IconButton">
+        <item name="iconTint">@color/texto</item>
+    </style>
+
+    <!-- Setas da faixa de partidas: apagam quando não há mais para onde rolar. -->
+    <style name="Widget.Replica.BotaoDeSeta" parent="Widget.Material3.Button.IconButton">
+        <item name="iconTint">@color/seletor_icone_seta</item>
+        <item name="iconSize">26dp</item>
+    </style>
+
+</resources>

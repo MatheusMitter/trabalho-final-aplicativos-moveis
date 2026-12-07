@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    tools:context=".HistoricoActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="-12dp"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonVoltar"
+            style="@style/Widget.Replica.BotaoDeIcone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/descricao_voltar"
+            app:icon="@drawable/ic_voltar" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonAtualizar"
+            style="@style/Widget.Replica.BotaoDeIcone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/descricao_atualizar"
+            app:icon="@drawable/ic_atualizar" />
+    </LinearLayout>
+
+    <!-- Título centralizado, com o filete embaixo e espaço dos dois lados -->
+    <TextView
+        android:id="@+id/textTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="@font/gloock"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:letterSpacing="0.02"
+        android:text="@string/historico_titulo"
+        android:textColor="@color/texto"
+        android:textSize="33sp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="14dp"
+        android:importantForAccessibility="no"
+        app:srcCompat="@drawable/ornamento" />
+
+    <TextView
+        android:id="@+id/textSubtitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.Replica.Corpo"
+        android:textSize="13sp"
+        tools:text="Partidas registradas no WebService · grupo replica-7erros" />
+
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/toggleLista"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonRecentes"
+            style="@style/Widget.Replica.Botao.Opcao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/aba_recentes" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonMelhores"
+            style="@style/Widget.Replica.Botao.Opcao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/aba_melhores" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonMinhas"
+            style="@style/Widget.Replica.Botao.Opcao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/aba_minhas" />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <!-- Diz o que a aba escolhida está listando -->
+    <TextView
+        android:id="@+id/textLegenda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+        tools:text="As 10 partidas mais recentes" />
+
+    <!-- Aviso de partidas jogadas sem conexão que ainda não chegaram ao servidor -->
+    <TextView
+        android:id="@+id/textPendentes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/fundo_etiqueta"
+        android:backgroundTint="@color/ouro_fundo"
+        android:drawablePadding="10dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="11dp"
+        android:textColor="@color/ouro"
+        android:textSize="13sp"
+        android:visibility="gone"
+        app:drawableStartCompat="@drawable/ic_nuvem_off"
+        app:drawableTint="@color/ouro"
+        tools:text="1 partida aguardando envio ao WebService"
+        tools:visibility="visible" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="14dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:layoutAnimation="@anim/entrada_da_lista"
+            android:paddingBottom="20dp"
+            android:scrollbars="none"
+            tools:listitem="@layout/item_jogada" />
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/ouro"
+            app:indicatorSize="36dp"
+            app:trackThickness="3dp" />
+
+        <!-- Lista vazia ou falha na consulta -->
+        <LinearLayout
+            android:id="@+id/layoutAviso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ImageView
+                android:id="@+id/imageAviso"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:importantForAccessibility="no"
+                app:srcCompat="@drawable/ic_nuvem_off"
+                app:tint="@color/texto_inativo" />
+
+            <TextView
+                android:id="@+id/textAvisoTitulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/gloock"
+                android:gravity="center"
+                android:letterSpacing="0.02"
+                android:lineSpacingExtra="2dp"
+                android:textColor="@color/texto"
+                android:textSize="24sp"
+                tools:text="Não foi possível consultar o WebService" />
+
+            <TextView
+                android:id="@+id/textAvisoDetalhe"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:textAppearance="@style/TextAppearance.Replica.Corpo"
+                tools:text="Confira a conexão e tente de novo." />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonTentar"
+                style="@style/Widget.Replica.Botao.Secundario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:paddingHorizontal="28dp"
+                android:text="@string/tentar_novamente"
+                app:icon="@drawable/ic_atualizar" />
+        </LinearLayout>
+    </FrameLayout>
+
+</LinearLayout>

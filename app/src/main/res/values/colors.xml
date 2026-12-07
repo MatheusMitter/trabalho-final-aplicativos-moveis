@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Superfícies: o museu depois que fechou, à noite -->
+    <color name="fundo">#0A0D14</color>
+    <color name="superficie">#131824</color>
+    <color name="superficie_alta">#1C2231</color>
+    <color name="contorno">#283044</color>
+    <color name="contorno_forte">#46506A</color>
+
+    <!-- Texto -->
+    <color name="texto">#F5F0E6</color>
+    <color name="texto_suave">#AEB2C0</color>
+    <color name="texto_inativo">#6B7186</color>
+
+    <!-- Acento principal: a luz da lanterna e o dourado das molduras -->
+    <color name="ouro">#E8C06A</color>
+    <color name="ouro_claro">#F8E0A0</color>
+    <color name="ouro_escuro">#C08C36</color>
+    <color name="ouro_fundo">#2B2413</color>
+    <color name="texto_sobre_ouro">#1B1407</color>
+
+    <!-- Vermelho: só para erro e tempo acabando -->
+    <color name="vermelhao_texto">#F47A57</color>
+    <color name="vermelhao_fundo">#33150C</color>
+
+    <!-- Pódio do histórico -->
+    <color name="prata">#CDD5E2</color>
+    <color name="prata_fundo">#20273A</color>
+    <color name="bronze">#DB9661</color>
+    <color name="bronze_fundo">#2C1D15</color>
+
+    <!-- Estados -->
+    <color name="verde">#7BD0A6</color>
+    <color name="verde_fundo">#12271F</color>
+    <color name="ambar">#E3B04B</color>
+
+    <!-- Marcações sobre as imagens do jogo -->
+    <color name="marca_acerto">#FFF9EC</color>
+    <color name="marca_sombra">#B3000000</color>
+    <color name="marca_erro">#E5532D</color>
+    <color name="marca_revelada">#E3B04B</color>
+
+    <color name="branco">#FFFFFF</color>
+</resources>

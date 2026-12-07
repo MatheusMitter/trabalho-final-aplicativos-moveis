@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Conteúdo do AlertDialog "Meus recordes": melhores pontuações e vitórias mais rápidas do jogador. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fadingEdgeLength="20dp"
+    android:requiresFadingEdge="vertical"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="8dp">
+
+        <!-- Recorde guardado com SharedPreferences -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/fundo_cartao_recorde"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/recordes_local"
+                android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+                android:textColor="@color/ouro"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/textRecordeLocal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:fontFamily="@font/gloock"
+                android:includeFontPadding="false"
+                android:textColor="@color/ouro"
+                android:textSize="44sp"
+                tools:text="2.450" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:text="@string/recordes_pontuacoes"
+            android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+            app:drawableStartCompat="@drawable/ic_trofeu_pequeno"
+            app:drawableTint="@color/texto_suave" />
+
+        <!-- As linhas são criadas pelo código a partir de item_recorde.xml -->
+        <LinearLayout
+            android:id="@+id/layoutPontuacoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/textSemPontuacoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="3dp"
+            android:textAppearance="@style/TextAppearance.Replica.Corpo"
+            android:visibility="gone"
+            tools:text="@string/recordes_sem_pontuacoes"
+            tools:visibility="visible" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:text="@string/recordes_tempos"
+            android:textAppearance="@style/TextAppearance.Replica.Rotulo"
+            app:drawableStartCompat="@drawable/ic_relogio_pequeno"
+            app:drawableTint="@color/texto_suave" />
+
+        <LinearLayout
+            android:id="@+id/layoutTempos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/textSemTempos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/recordes_sem_tempos"
+            android:textAppearance="@style/TextAppearance.Replica.Corpo"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/recordes_origem"
+            android:textColor="@color/texto_inativo"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</ScrollView>

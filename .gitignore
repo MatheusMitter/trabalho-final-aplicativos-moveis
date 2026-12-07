@@ -1,0 +1,21 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+# Configuração local do Android Studio: ele recria a pasta ao abrir o projeto
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Anotações de trabalho, fora da entrega
+/HANDOFF.md
+/REQUISITOS.md
+/DEMONSTRACAO.md
+
+# Arquivos intermediários do gerador de cenas
+/tools/saida/
+__pycache__/

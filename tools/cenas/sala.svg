@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" data-titulo="Sala 1962">
+  <defs>
+    <linearGradient id="parede" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37706B"/>
+      <stop offset="1" stop-color="#234B48"/>
+    </linearGradient>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24265A"/>
+      <stop offset=".5" stop-color="#9C4279"/>
+      <stop offset=".82" stop-color="#EE8E5B"/>
+      <stop offset="1" stop-color="#F7C56B"/>
+    </linearGradient>
+    <linearGradient id="piso" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B27C4A"/>
+      <stop offset="1" stop-color="#C9945F"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9B0" stop-opacity=".40"/>
+      <stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE3A3" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vinheta" cx=".5" cy=".45" r=".78">
+      <stop offset=".55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".34"/>
+    </radialGradient>
+    <clipPath id="vidro"><rect x="84" y="84" width="272" height="332"/></clipPath>
+    <filter id="grao" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 -.2"/>
+    </filter>
+  </defs>
+
+  <!-- Parede, rodapé e piso -->
+  <rect width="1200" height="630" fill="url(#parede)"/>
+  <rect y="616" width="1200" height="14" fill="#E9DCC3"/>
+  <rect y="630" width="1200" height="270" fill="url(#piso)"/>
+  <g stroke="#9F6C3E" stroke-width="2" opacity=".75">
+    <line x1="0" y1="672" x2="1200" y2="672"/>
+    <line x1="0" y1="720" x2="1200" y2="720"/>
+    <line x1="0" y1="776" x2="1200" y2="776"/>
+    <line x1="0" y1="838" x2="1200" y2="838"/>
+    <line x1="210" y1="630" x2="210" y2="672"/>
+    <line x1="760" y1="630" x2="760" y2="672"/>
+    <line x1="1010" y1="672" x2="1010" y2="720"/>
+    <line x1="40" y1="720" x2="40" y2="776"/>
+    <line x1="880" y1="720" x2="880" y2="776"/>
+    <line x1="1120" y1="776" x2="1120" y2="838"/>
+    <line x1="770" y1="838" x2="770" y2="900"/>
+  </g>
+
+  <!-- Janela com a cidade ao entardecer -->
+  <rect x="64" y="64" width="312" height="372" rx="5" fill="#EFE4CD"/>
+  <rect x="84" y="84" width="272" height="332" fill="url(#ceu)"/>
+  <g clip-path="url(#vidro)">
+    <circle cx="306" cy="142" r="25" fill="#FBF0D2" data-dif="5" data-estado="a" data-nome="lua" data-nivel="2"/>
+    <rect x="84" y="302" width="46" height="120" fill="#1B1E45"/>
+    <rect x="124" y="262" width="40" height="160" fill="#262B5C"/>
+    <rect x="168" y="320" width="50" height="100" fill="#1B1E45"/>
+    <rect x="224" y="238" width="42" height="180" fill="#262B5C"/>
+    <rect x="243" y="206" width="4" height="34" fill="#262B5C"/>
+    <rect x="266" y="292" width="38" height="130" fill="#1B1E45"/>
+    <rect x="300" y="332" width="58" height="90" fill="#262B5C"/>
+    <g fill="#F7CE6B">
+      <rect x="94" y="316" width="7" height="9"/><rect x="110" y="316" width="7" height="9"/>
+      <rect x="94" y="344" width="7" height="9"/><rect x="110" y="372" width="7" height="9"/>
+      <rect x="134" y="276" width="7" height="9"/><rect x="148" y="304" width="7" height="9"/>
+      <rect x="134" y="332" width="7" height="9"/><rect x="148" y="360" width="7" height="9"/>
+      <rect x="180" y="334" width="7" height="9"/><rect x="198" y="362" width="7" height="9"/>
+      <rect x="232" y="254" width="7" height="9"/><rect x="250" y="254" width="7" height="9"/>
+      <rect x="232" y="282" width="7" height="9"/><rect x="250" y="310" width="7" height="9"/>
+      <rect x="232" y="338" width="7" height="9"/><rect x="250" y="366" width="7" height="9"/>
+      <rect x="276" y="306" width="7" height="9"/><rect x="290" y="334" width="7" height="9"/>
+      <rect x="312" y="346" width="7" height="9"/><rect x="334" y="346" width="7" height="9"/>
+      <rect x="312" y="374" width="7" height="9"/>
+    </g>
+  </g>
+  <rect x="216" y="84" width="8" height="332" fill="#EFE4CD"/>
+  <rect x="84" y="246" width="272" height="8" fill="#EFE4CD"/>
+  <rect x="60" y="448" width="320" height="7" fill="#17322F" opacity=".55"/>
+  <rect x="52" y="432" width="336" height="16" rx="3" fill="#F7EEDB"/>
+
+  <!-- Gato no parapeito -->
+  <g fill="#171514">
+    <ellipse cx="150" cy="400" rx="30" ry="34"/>
+    <circle cx="160" cy="356" r="20"/>
+    <polygon points="145,345 149,324 159,341"/>
+    <polygon points="163,341 173,324 177,345"/>
+  </g>
+  <path d="M128,424 C100,428 94,466 112,488" fill="none" stroke="#171514" stroke-width="10" stroke-linecap="round"
+        data-dif="13" data-estado="a" data-nome="cauda do gato" data-nivel="2"/>
+  <path d="M128,424 C108,428 92,426 76,416" fill="none" stroke="#171514" stroke-width="10" stroke-linecap="round"
+        display="none" data-dif="13" data-estado="b"/>
+
+  <!-- Relógio raiado -->
+  <g transform="translate(612,170)">
+    <g stroke="#6E452A" stroke-width="5" stroke-linecap="round">
+      <line y1="-50" y2="-90"/><line y1="-50" y2="-70" transform="rotate(30)"/>
+      <line y1="-50" y2="-90" transform="rotate(60)"/><line y1="-50" y2="-70" transform="rotate(90)"/>
+      <line y1="-50" y2="-90" transform="rotate(120)"/><line y1="-50" y2="-70" transform="rotate(150)"/>
+      <line y1="-50" y2="-90" transform="rotate(180)"/><line y1="-50" y2="-70" transform="rotate(210)"/>
+      <line y1="-50" y2="-90" transform="rotate(240)"/><line y1="-50" y2="-70" transform="rotate(270)"/>
+      <line y1="-50" y2="-90" transform="rotate(300)"/><line y1="-50" y2="-70" transform="rotate(330)"/>
+    </g>
+    <g fill="#E2A82D">
+      <circle cy="-92" r="7"/><circle cy="-92" r="7" transform="rotate(60)"/>
+      <circle cy="-92" r="7" transform="rotate(120)"/><circle cy="-92" r="7" transform="rotate(180)"/>
+      <circle cy="-92" r="7" transform="rotate(240)"/><circle cy="-92" r="7" transform="rotate(300)"/>
+    </g>
+    <circle r="44" fill="#E2A82D"/>
+    <circle r="34" fill="#F1E6CF"/>
+    <g stroke="#1D1B1A" stroke-linecap="round">
+      <line y2="-26" stroke-width="4" transform="rotate(60)"/>
+      <line y2="-17" stroke-width="6" transform="rotate(-60)"
+            data-dif="1" data-estado="a" data-nome="ponteiro do relógio" data-nivel="3"/>
+      <line y2="-17" stroke-width="6" transform="rotate(150)" display="none" data-dif="1" data-estado="b"/>
+    </g>
+    <circle r="5" fill="#1D1B1A"/>
+  </g>
+
+  <!-- Quadros -->
+  <rect x="736" y="86" width="140" height="186" fill="#1A3936" opacity=".5"/>
+  <rect x="730" y="80" width="140" height="186" rx="3" fill="#4A2D1A"/>
+  <rect x="740" y="90" width="120" height="166" fill="#F1E6CF"/>
+  <rect x="754" y="104" width="92" height="138" fill="#E6D6B4"/>
+  <circle cx="800" cy="152" r="30" fill="#CF5B2F" data-dif="2" data-estado="a" data-nome="círculo do quadro" data-nivel="1"/>
+  <circle cx="800" cy="152" r="30" fill="#2F6F8F" display="none" data-dif="2" data-estado="b"/>
+  <path d="M768,228 a32,32 0 0 1 64,0 z" fill="#25504D"/>
+  <rect x="768" y="228" width="64" height="6" fill="#E2A82D"/>
+
+  <rect x="901" y="116" width="180" height="134" fill="#1A3936" opacity=".5"/>
+  <rect x="895" y="110" width="180" height="134" rx="3" fill="#4A2D1A"/>
+  <rect x="905" y="120" width="160" height="114" fill="#F1E6CF"/>
+  <rect x="919" y="134" width="132" height="86" fill="#E6D6B4"/>
+  <rect x="934" y="150" width="24" height="60" rx="12" fill="#E2A82D"/>
+  <rect x="968" y="150" width="24" height="60" rx="12" fill="#D9958A"/>
+  <rect x="1002" y="150" width="24" height="60" rx="12" fill="#25504D"
+        data-dif="6" data-estado="a" data-nome="forma do quadro" data-nivel="2"/>
+  <circle cx="1014" cy="180" r="14" fill="#25504D" display="none" data-dif="6" data-estado="b"/>
+
+  <!-- Luminária de arco -->
+  <polygon points="442,292 518,292 592,470 368,470" fill="url(#cone)"/>
+  <path d="M668,628 C680,390 640,236 492,258" fill="none" stroke="#1D1B1A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M436,292 a44,42 0 0 1 88,0 z" fill="#1D1B1A" data-dif="14" data-estado="a" data-nome="cúpula da luminária" data-nivel="1"/>
+  <path d="M436,292 a44,42 0 0 1 88,0 z" fill="#F1E6CF" display="none" data-dif="14" data-estado="b"/>
+  <ellipse cx="480" cy="292" rx="44" ry="7" fill="#EDBF55"/>
+  <rect x="636" y="626" width="64" height="20" rx="4" fill="#EDE6DA"/>
+  <path d="M646,632 l14,6 M672,630 l12,10" stroke="#C9C0B1" stroke-width="2" fill="none"/>
+
+  <!-- Aparador -->
+  <ellipse cx="905" cy="646" rx="205" ry="11" fill="#000000" opacity=".2"/>
+  <polygon points="748,580 768,580 762,642 754,642" fill="#4A2D1A"/>
+  <polygon points="1042,580 1062,580 1056,642 1048,642" fill="#4A2D1A"/>
+  <rect x="720" y="452" width="370" height="130" rx="6" fill="#6E452A"/>
+  <rect x="714" y="446" width="382" height="13" rx="4" fill="#8A5A38"/>
+  <rect x="732" y="470" width="106" height="100" rx="3" fill="#7C5032"/>
+  <rect x="844" y="470" width="106" height="100" rx="3" fill="#7C5032"/>
+  <circle cx="826" cy="520" r="6" fill="#E2A82D"/>
+  <circle cx="856" cy="520" r="6" fill="#E2A82D"/>
+  <rect x="960" y="470" width="118" height="29" rx="3" fill="#7C5032"/>
+  <rect x="960" y="505" width="118" height="29" rx="3" fill="#7C5032"/>
+  <rect x="960" y="540" width="118" height="30" rx="3" fill="#7C5032"/>
+  <rect x="999" y="481" width="40" height="7" rx="3.5" fill="#E2A82D"/>
+  <rect x="999" y="516" width="40" height="7" rx="3.5" fill="#E2A82D"
+        data-dif="12" data-estado="a" data-nome="puxador da gaveta" data-nivel="3"/>
+  <rect x="999" y="551" width="40" height="7" rx="3.5" fill="#E2A82D"/>
+
+  <!-- Vaso com ramos -->
+  <g fill="none" stroke="#2F5D3A" stroke-width="3" stroke-linecap="round">
+    <path d="M770,378 C766,350 756,330 746,312"/>
+    <path d="M770,378 C772,346 772,322 770,300"/>
+  </g>
+  <g fill="#3E7046">
+    <ellipse cx="744" cy="310" rx="9" ry="6" transform="rotate(-40 744 310)"/>
+    <ellipse cx="753" cy="334" rx="9" ry="6" transform="rotate(20 753 334)"/>
+    <ellipse cx="758" cy="322" rx="9" ry="6" transform="rotate(-60 758 322)"/>
+    <ellipse cx="770" cy="298" rx="9" ry="6" transform="rotate(-90 770 298)"/>
+    <ellipse cx="778" cy="322" rx="9" ry="6" transform="rotate(-20 778 322)"/>
+    <ellipse cx="764" cy="340" rx="9" ry="6" transform="rotate(40 764 340)"/>
+  </g>
+  <g data-dif="8" data-estado="a" data-nome="ramo do vaso" data-nivel="2">
+    <path d="M770,378 C778,352 790,334 802,318" fill="none" stroke="#2F5D3A" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#3E7046">
+      <ellipse cx="804" cy="316" rx="9" ry="6" transform="rotate(-50 804 316)"/>
+      <ellipse cx="796" cy="338" rx="9" ry="6" transform="rotate(10 796 338)"/>
+      <ellipse cx="788" cy="330" rx="9" ry="6" transform="rotate(-80 788 330)"/>
+    </g>
+  </g>
+  <rect x="762" y="372" width="16" height="22" fill="#F1E6CF"/>
+  <ellipse cx="770" cy="418" rx="23" ry="30" fill="#F1E6CF"/>
+  <path d="M748,410 a23,30 0 0 0 44,0 a40,20 0 0 1 -44,0 z" fill="#D9958A"/>
+
+  <!-- Livros -->
+  <rect x="866" y="429" width="98" height="17" rx="2" fill="#F1E6CF"/>
+  <rect x="866" y="434" width="98" height="3" fill="#D8CBB0"/>
+  <rect x="876" y="413" width="84" height="16" rx="2" fill="#CF5B2F"/>
+  <rect x="870" y="399" width="76" height="14" rx="2" fill="#E2A82D"
+        data-dif="9" data-estado="a" data-nome="livro do topo" data-nivel="2"/>
+
+  <!-- Abajur de mesa -->
+  <circle cx="1030" cy="372" r="110" fill="url(#halo)"/>
+  <ellipse cx="1030" cy="444" rx="20" ry="5" fill="#4A2D1A"/>
+  <path d="M1014,444 C1004,420 1018,402 1030,402 C1042,402 1056,420 1046,444 z" fill="#D9958A"/>
+  <rect x="1027" y="386" width="6" height="18" fill="#1D1B1A"/>
+  <polygon points="998,388 1062,388 1049,338 1011,338" fill="#E2A82D"
+           data-dif="3" data-estado="a" data-nome="cúpula do abajur" data-nivel="1"/>
+  <polygon points="998,388 1062,388 1049,338 1011,338" fill="#F1E6CF" display="none" data-dif="3" data-estado="b"/>
+
+  <!-- Planta -->
+  <ellipse cx="1156" cy="646" rx="52" ry="9" fill="#000000" opacity=".2"/>
+  <path d="M1124,554 C1104,492 1092,440 1096,388 C1118,430 1134,492 1140,554 z" fill="#244A2E"/>
+  <path d="M1140,554 C1128,472 1126,402 1136,338 C1152,402 1156,472 1154,554 z" fill="#2F5D3A"/>
+  <path d="M1158,554 C1152,452 1162,362 1178,300 C1188,372 1182,462 1172,554 z" fill="#3E7046"/>
+  <path d="M1174,554 C1180,482 1190,432 1200,402 L1200,486 C1196,512 1190,532 1188,554 z" fill="#2F5D3A"/>
+  <path d="M1146,554 C1138,506 1140,458 1150,414 C1162,458 1164,506 1160,554 z" fill="#5C9160"
+        data-dif="7" data-estado="a" data-nome="folha da planta" data-nivel="2"/>
+  <polygon points="1118,562 1194,562 1186,642 1126,642" fill="#F1E6CF"/>
+  <rect x="1112" y="552" width="88" height="13" rx="3" fill="#E4D6BA"/>
+
+  <!-- Tapete -->
+  <rect x="80" y="704" width="640" height="150" rx="18" fill="#EADFC8"/>
+  <rect x="97" y="719" width="606" height="120" rx="9" fill="none" stroke="#CF5B2F" stroke-width="4"/>
+  <polygon points="180,749 216,779 180,809 144,779" fill="#25504D"/>
+  <polygon points="620,749 656,779 620,809 584,779" fill="#E2A82D"
+           data-dif="10" data-estado="a" data-nome="losango do tapete" data-nivel="2"/>
+  <polygon points="620,749 656,779 620,809 584,779" fill="#25504D" display="none" data-dif="10" data-estado="b"/>
+
+  <!-- Sofá -->
+  <ellipse cx="360" cy="650" rx="275" ry="13" fill="#000000" opacity=".22"/>
+  <polygon points="146,598 166,598 161,646 151,646" fill="#4A2D1A"/>
+  <polygon points="554,598 574,598 569,646 559,646" fill="#4A2D1A"/>
+  <rect x="130" y="456" width="460" height="116" rx="28" fill="#CF5B2F"/>
+  <circle cx="245" cy="500" r="5" fill="#A8431F"/>
+  <circle cx="360" cy="500" r="5" fill="#A8431F"/>
+  <circle cx="475" cy="500" r="5" fill="#A8431F"/>
+  <rect x="150" y="540" width="420" height="62" rx="14" fill="#DF6D40"/>
+  <line x1="360" y1="545" x2="360" y2="600" stroke="#B8491F" stroke-width="3"/>
+  <rect x="104" y="500" width="58" height="102" rx="22" fill="#BE4F27"/>
+  <rect x="558" y="500" width="58" height="102" rx="22" fill="#BE4F27"/>
+  <g transform="rotate(-8 218 515)">
+    <rect x="176" y="478" width="84" height="74" rx="14" fill="#F1E6CF"/>
+    <g stroke="#E2A82D" stroke-width="5">
+      <line x1="196" y1="482" x2="196" y2="548"/><line x1="218" y1="480" x2="218" y2="550"/><line x1="240" y1="482" x2="240" y2="548"/>
+    </g>
+  </g>
+  <rect x="468" y="482" width="80" height="70" rx="14" fill="#E2A82D" transform="rotate(7 508 517)"
+        data-dif="4" data-estado="a" data-nome="almofada" data-nivel="1"/>
+  <rect x="468" y="482" width="80" height="70" rx="14" fill="#2F6F8F" transform="rotate(7 508 517)"
+        display="none" data-dif="4" data-estado="b"/>
+
+  <!-- Mesa de centro -->
+  <ellipse cx="400" cy="838" rx="150" ry="11" fill="#000000" opacity=".16"/>
+  <g stroke="#4A2D1A" stroke-width="8" stroke-linecap="round">
+    <line x1="300" y1="754" x2="286" y2="826"/>
+    <line x1="500" y1="754" x2="514" y2="826"/>
+    <line x1="400" y1="770" x2="400" y2="838"/>
+  </g>
+  <ellipse cx="400" cy="752" rx="142" ry="30" fill="#6E452A"/>
+  <ellipse cx="400" cy="742" rx="142" ry="30" fill="#8F5F3B"/>
+  <ellipse cx="400" cy="740" rx="126" ry="23" fill="#9A6944" opacity=".7"/>
+  <!-- fruteira -->
+  <circle cx="314" cy="717" r="11" fill="#F08A2C"/>
+  <circle cx="334" cy="712" r="11" fill="#F29A3D"/>
+  <circle cx="353" cy="717" r="10" fill="#F08A2C" data-dif="11" data-estado="a" data-nome="laranja da fruteira" data-nivel="3"/>
+  <path d="M296,722 a38,20 0 0 0 76,0 z" fill="#F1E6CF"/>
+  <!-- xícara -->
+  <ellipse cx="482" cy="740" rx="27" ry="7" fill="#F1E6CF"/>
+  <g data-dif="15" data-estado="a" data-nome="xícara" data-nivel="2">
+    <circle cx="500" cy="726" r="7" fill="none" stroke="#D9958A" stroke-width="4"/>
+    <rect x="468" y="716" width="28" height="21" rx="5" fill="#D9958A"/>
+    <ellipse cx="482" cy="717" rx="14" ry="3.5" fill="#6B3A22"/>
+  </g>
+
+  <!-- Acabamento: vinheta e grão de impressão -->
+  <rect width="1200" height="900" fill="url(#vinheta)"/>
+  <rect width="1200" height="900" filter="url(#grao)"/>
+</svg>

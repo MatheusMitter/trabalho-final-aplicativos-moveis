@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marca do jogo: o quadro original (contorno) e a réplica (cheia), que difere por um ponto. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M37,31h20a5,5 0,0 1,5 5v20a5,5 0,0 1,-5 5h-20a5,5 0,0 1,-5 -5v-20a5,5 0,0 1,5 -5z"
+        android:strokeColor="#A7A29A"
+        android:strokeWidth="3" />
+    <path
+        android:fillColor="#A7A29A"
+        android:pathData="M51.5,42.5m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <path
+        android:fillColor="#F2EDE4"
+        android:pathData="M51,46h20a5,5 0,0 1,5 5v20a5,5 0,0 1,-5 5h-20a5,5 0,0 1,-5 -5v-20a5,5 0,0 1,5 -5z" />
+    <path
+        android:fillColor="#E5532D"
+        android:pathData="M65.5,57.5m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+</vector>
