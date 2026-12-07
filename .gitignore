@@ -4,6 +4,8 @@
 /local.properties
 # Configuração local do Android Studio: ele recria a pasta ao abrir o projeto
 /.idea/
+# Criado pelo Android Studio ao abrir o projeto; fixaria o Java do Gradle de quem compila
+/gradle/gradle-daemon-jvm.properties
 .DS_Store
 /build
 /captures
