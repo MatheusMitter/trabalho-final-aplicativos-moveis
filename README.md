@@ -135,12 +135,12 @@ O código fica em `app/src/main/java/com/aplicativosmoveis/replica`:
 - `rede`: requisições HTTP e comunicação com o WebService.
 - `adapter`: adapters das listas.
 - `model`: classes de dados.
-- `util`: recorde, ranking, sons e formatação.
+- `util`: recorde e perfil (SharedPreferences), ranking, sons, avatar e formatação.
 
 As regras do jogo têm testes unitários em `app/src/test`.
 
 ## Créditos
 
 - Fonte dos títulos: Gloock, licença SIL Open Font License (`licencas/Gloock-OFL.txt`).
-- Ícones: Material Icons, licença Apache 2.0.
+- Ícones: Material Icons, licença Apache 2.0. A coroa e o ornamento dos títulos foram desenhados para o jogo.
 - WebService: disponibilizado pelo professor da disciplina.
